@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Demonstrativo>
+  <CodigoMensagem>MSN001</CodigoMensagem>
+  <NumeroControleIF>1234567890</NumeroControleIF>
+  <ISPBIF>12345678</ISPBIF>
+  <CodigoRCO>RCO999</CodigoRCO>
+  <DataInicioPeriodoCalculo>2024-11-01</DataInicioPeriodoCalculo>
+  <DataFimPeriodoCalculo>2025-01-31</DataFimPeriodoCalculo>
+  <GrupoDemonstrativo>
+    <DataReferenciaDemonstrativo>2024-11-30</DataReferenciaDemonstrativo>
+    <IndicadorInclusaoOuAlteracao>I</IndicadorInclusaoOuAlteracao>
+    <GrupoItemIncidencia>
+      <CodigoItemBaseIncidencia>ITM001</CodigoItemBaseIncidencia>
+      <ValorItemDemonstrativo>1000.5</ValorItemDemonstrativo>
+    </GrupoItemIncidencia>
+    <GrupoItemIncidencia>
+      <CodigoItemBaseIncidencia>ITM002</CodigoItemBaseIncidencia>
+      <ValorItemDemonstrativo>250.75</ValorItemDemonstrativo>
+    </GrupoItemIncidencia>
+  </GrupoDemonstrativo>
+  <GrupoDemonstrativo>
+    <DataReferenciaDemonstrativo>2024-12-31</DataReferenciaDemonstrativo>
+    <IndicadorInclusaoOuAlteracao>I</IndicadorInclusaoOuAlteracao>
+    <GrupoItemIncidencia>
+      <CodigoItemBaseIncidencia>ITM001</CodigoItemBaseIncidencia>
+      <ValorItemDemonstrativo>1000.5</ValorItemDemonstrativo>
+    </GrupoItemIncidencia>
+    <GrupoItemIncidencia>
+      <CodigoItemBaseIncidencia>ITM002</CodigoItemBaseIncidencia>
+      <ValorItemDemonstrativo>250.75</ValorItemDemonstrativo>
+    </GrupoItemIncidencia>
+  </GrupoDemonstrativo>
+  <GrupoDemonstrativo>
+    <DataReferenciaDemonstrativo>2025-01-31</DataReferenciaDemonstrativo>
+    <IndicadorInclusaoOuAlteracao>I</IndicadorInclusaoOuAlteracao>
+    <GrupoItemIncidencia>
+      <CodigoItemBaseIncidencia>ITM001</CodigoItemBaseIncidencia>
+      <ValorItemDemonstrativo>1000.5</ValorItemDemonstrativo>
+    </GrupoItemIncidencia>
+    <GrupoItemIncidencia>
+      <CodigoItemBaseIncidencia>ITM002</CodigoItemBaseIncidencia>
+      <ValorItemDemonstrativo>250.75</ValorItemDemonstrativo>
+    </GrupoItemIncidencia>
+  </GrupoDemonstrativo>
+  <DataMovimento>2025-02-05</DataMovimento>
+</Demonstrativo>
